@@ -67,8 +67,7 @@ The Relay After the transistor is triggered, the current that flows through the 
 _**E) Diode**_
  The most common function of a diode is to allow an electric current to pass in one direction (called the diode's forward direction), while blocking current in the opposite direction (the reverse direction). Thus, the diode can be viewed as an electronic version of a check valve. As the relay coil is energized with DC, a diode is installed across the coil to dissipate the energy from the collapsing magnetic field at deactivation, which would otherwise generate a spike of voltage and might cause damage to circuit components. This diode can be seen as a freewheel diode. The diode chosen for this function is the 1N4001 as it can handle up to 1A efficiently. 
 
-
-_**F) LED **_
+_**F) LED working**_
 The LED's used in the prototype represent the actual high and low beams. 
 LED 1 ( Red LED) represents the high beam light and is connected to Normally Closed (NC) terminal of the relay. When the switch is closed in the dark, the high resistance of the Light Dependent Resistor prevents current from going through the transistor so the high beam LED displays and stays on. 
 On the other hand, LED 2 (Yellow LED) is the low beam light. It is connected to the Normally Open terminal of the relay which depends on the resistance of the Light Dependent Resistor and the potential divider network. It is switched on when light is incident on the LDR and current flows to the BJT. 
